@@ -1,0 +1,35 @@
+<p>roles works!</p>
+
+<div class="row">
+    <div class="col-4">
+        <p>{{name}}</p>
+    </div>
+
+    <div class="col-4">
+        <p>{{date}}</p>
+    </div>
+
+    <div class="col-4">
+        <p>{{version}}</p>
+    </div>
+
+</div>
+
+<div class="row">
+    <div class="col-3">
+        <input type="text" class="form-control" [value]="name">
+    </div>
+    <div class="col-3">
+        <input [type]="type">
+    </div>
+    <div class="col-3">
+        <input type="text" [(ngModel)]="name">
+    </div>
+</div>
+
+<div class="row mt-3">
+    <div class="col-3"><button (click)="ShowAlert()" class="btn btn-primary">dot net</button></div>
+    <div class="col-3"><button (click)="ShowAlert2('angular')" class="btn btn-primary">angular</button></div>
+    <div class="col-3"><button (click)="ShowAlert2('react')" class="btn btn-primary">react</button></div>
+</div>
+

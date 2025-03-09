@@ -1,0 +1,13 @@
+<div class="col-12 justify-content-center d-flex">
+    <div class="btn-group" role="group" aria-label="Basic example">
+        <button type="button" (click)="CurrentTab('Roles')" class="btn btn-primary">Roles</button>
+        <button type="button" (click)="CurrentTab('Designation')" class="btn btn-primary">Designation</button>
+      </div>
+</div>
+
+<div class="col-12" *ngIf="TabSelect == 'Roles'">
+    <app-roles></app-roles>
+</div>
+<div class="col-12" *ngIf="TabSelect == 'Designation'">
+    <app-designation></app-designation>
+</div>
